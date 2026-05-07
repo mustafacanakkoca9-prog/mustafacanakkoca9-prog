@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Mustafa Can Akkoca
 
-<!--
-**mustafacanakkoca9-prog/mustafacanakkoca9-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI Operator Programming Student
 
-Here are some ideas to get you started:
+💻 I am interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python Programming
+* Artificial Intelligence
+* Software Development
+* Backend Development
+
+🚀 Currently learning:
+
+* Python
+* Git & GitHub
+* Artificial Intelligence Technologies
+
+📌 My goal:
+To improve myself in software development and gain experience through internships and projects.
+
+## Technologies I Use
+
+* Python
+* GitHub
+* HTML
+* CSS
+
+## Contact
+
+* LinkedIn: https://www.linkedin.com/in/mustafa-can-akkoca-751400408/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BKO7glKLdSBaqub7EO%2FlsFQ%3D%3D
